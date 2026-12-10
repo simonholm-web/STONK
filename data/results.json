@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:43:50.421101+00:00",
+  "generated_at": "2026-12-10T20:37:36.126034+00:00",
   "ticker_count": 53,
   "strong_buys": 0,
   "results": [
@@ -25,7 +25,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:41:55.448010+00:00"
+      "fetched_at": "2026-12-10T20:35:40.978621+00:00"
     },
     {
       "s": "ONDS",
@@ -49,7 +49,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:41:58.203154+00:00"
+      "fetched_at": "2026-12-10T20:35:43.458380+00:00"
     },
     {
       "s": "ACHR",
@@ -73,7 +73,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:00.544468+00:00"
+      "fetched_at": "2026-12-10T20:35:45.968307+00:00"
     },
     {
       "s": "JOBY",
@@ -97,7 +97,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:03.054517+00:00"
+      "fetched_at": "2026-12-10T20:35:48.294637+00:00"
     },
     {
       "s": "KTOS",
@@ -121,7 +121,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:05.212047+00:00"
+      "fetched_at": "2026-12-10T20:35:50.733244+00:00"
     },
     {
       "s": "AVAV",
@@ -145,7 +145,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:07.714572+00:00"
+      "fetched_at": "2026-12-10T20:35:53.168293+00:00"
     },
     {
       "s": "MNTS",
@@ -169,7 +169,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:10.028339+00:00"
+      "fetched_at": "2026-12-10T20:35:55.626664+00:00"
     },
     {
       "s": "RKLB",
@@ -193,7 +193,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:12.348057+00:00"
+      "fetched_at": "2026-12-10T20:35:58.061677+00:00"
     },
     {
       "s": "ASTS",
@@ -217,7 +217,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:14.839821+00:00"
+      "fetched_at": "2026-12-10T20:36:00.690187+00:00"
     },
     {
       "s": "LUNR",
@@ -241,7 +241,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:17.399445+00:00"
+      "fetched_at": "2026-12-10T20:36:03.026192+00:00"
     },
     {
       "s": "IONQ",
@@ -265,7 +265,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:19.552290+00:00"
+      "fetched_at": "2026-12-10T20:36:05.328723+00:00"
     },
     {
       "s": "QBTS",
@@ -289,7 +289,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:21.706919+00:00"
+      "fetched_at": "2026-12-10T20:36:07.473023+00:00"
     },
     {
       "s": "RGTI",
@@ -313,7 +313,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:23.838791+00:00"
+      "fetched_at": "2026-12-10T20:36:09.611641+00:00"
     },
     {
       "s": "QUBT",
@@ -337,7 +337,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:25.985245+00:00"
+      "fetched_at": "2026-12-10T20:36:11.763560+00:00"
     },
     {
       "s": "CBRS",
@@ -361,7 +361,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:28.142852+00:00"
+      "fetched_at": "2026-12-10T20:36:14.188265+00:00"
     },
     {
       "s": "POET",
@@ -385,7 +385,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:30.653968+00:00"
+      "fetched_at": "2026-12-10T20:36:16.329564+00:00"
     },
     {
       "s": "KOPN",
@@ -409,7 +409,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:32.799460+00:00"
+      "fetched_at": "2026-12-10T20:36:18.477978+00:00"
     },
     {
       "s": "INDI",
@@ -433,7 +433,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:34.955172+00:00"
+      "fetched_at": "2026-12-10T20:36:20.785747+00:00"
     },
     {
       "s": "AEVA",
@@ -457,7 +457,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:37.106638+00:00"
+      "fetched_at": "2026-12-10T20:36:23.101446+00:00"
     },
     {
       "s": "LAZR",
@@ -481,7 +481,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:39.245050+00:00"
+      "fetched_at": "2026-12-10T20:36:25.234345+00:00"
     },
     {
       "s": "AUR",
@@ -505,7 +505,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:41.383107+00:00"
+      "fetched_at": "2026-12-10T20:36:27.563917+00:00"
     },
     {
       "s": "OUST",
@@ -529,7 +529,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:43.542285+00:00"
+      "fetched_at": "2026-12-10T20:36:29.699477+00:00"
     },
     {
       "s": "MVIS",
@@ -553,7 +553,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:45.694729+00:00"
+      "fetched_at": "2026-12-10T20:36:31.834596+00:00"
     },
     {
       "s": "ARBE",
@@ -577,7 +577,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:48.017648+00:00"
+      "fetched_at": "2026-12-10T20:36:33.968597+00:00"
     },
     {
       "s": "SERV",
@@ -601,7 +601,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:50.153366+00:00"
+      "fetched_at": "2026-12-10T20:36:36.118695+00:00"
     },
     {
       "s": "RR",
@@ -625,7 +625,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:52.295702+00:00"
+      "fetched_at": "2026-12-10T20:36:38.251900+00:00"
     },
     {
       "s": "KSCP",
@@ -649,7 +649,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:54.441249+00:00"
+      "fetched_at": "2026-12-10T20:36:40.379869+00:00"
     },
     {
       "s": "BBAI",
@@ -673,7 +673,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:56.578508+00:00"
+      "fetched_at": "2026-12-10T20:36:42.510304+00:00"
     },
     {
       "s": "SOUN",
@@ -697,7 +697,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:42:58.754513+00:00"
+      "fetched_at": "2026-12-10T20:36:44.682160+00:00"
     },
     {
       "s": "KULR",
@@ -721,7 +721,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:00.892413+00:00"
+      "fetched_at": "2026-12-10T20:36:46.824072+00:00"
     },
     {
       "s": "UPST",
@@ -745,7 +745,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:03.039444+00:00"
+      "fetched_at": "2026-12-10T20:36:48.976918+00:00"
     },
     {
       "s": "NET",
@@ -769,7 +769,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:05.188873+00:00"
+      "fetched_at": "2026-12-10T20:36:51.118140+00:00"
     },
     {
       "s": "CRWD",
@@ -793,7 +793,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:07.335320+00:00"
+      "fetched_at": "2026-12-10T20:36:53.260614+00:00"
     },
     {
       "s": "AI",
@@ -817,7 +817,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:09.480357+00:00"
+      "fetched_at": "2026-12-10T20:36:55.438001+00:00"
     },
     {
       "s": "MNDY",
@@ -841,7 +841,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:11.631340+00:00"
+      "fetched_at": "2026-12-10T20:36:57.573858+00:00"
     },
     {
       "s": "HEXA-B",
@@ -865,7 +865,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:13.769870+00:00"
+      "fetched_at": "2026-12-10T20:36:59.708194+00:00"
     },
     {
       "s": "MYCR",
@@ -889,7 +889,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:15.917972+00:00"
+      "fetched_at": "2026-12-10T20:37:01.843357+00:00"
     },
     {
       "s": "SAAB-B",
@@ -913,7 +913,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:18.242592+00:00"
+      "fetched_at": "2026-12-10T20:37:03.984413+00:00"
     },
     {
       "s": "TOBII",
@@ -937,7 +937,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:20.393702+00:00"
+      "fetched_at": "2026-12-10T20:37:06.118130+00:00"
     },
     {
       "s": "SIVERS",
@@ -961,7 +961,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:22.535494+00:00"
+      "fetched_at": "2026-12-10T20:37:08.250906+00:00"
     },
     {
       "s": "SINCH",
@@ -985,7 +985,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:24.674495+00:00"
+      "fetched_at": "2026-12-10T20:37:10.404271+00:00"
     },
     {
       "s": "EVO",
@@ -1009,7 +1009,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:26.815339+00:00"
+      "fetched_at": "2026-12-10T20:37:12.547901+00:00"
     },
     {
       "s": "ATCO-A",
@@ -1033,7 +1033,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:28.956317+00:00"
+      "fetched_at": "2026-12-10T20:37:14.694108+00:00"
     },
     {
       "s": "HUSQ-B",
@@ -1057,7 +1057,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:31.105041+00:00"
+      "fetched_at": "2026-12-10T20:37:16.844586+00:00"
     },
     {
       "s": "VITEC",
@@ -1081,7 +1081,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:33.277833+00:00"
+      "fetched_at": "2026-12-10T20:37:19.000272+00:00"
     },
     {
       "s": "NCAB",
@@ -1105,7 +1105,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:35.431218+00:00"
+      "fetched_at": "2026-12-10T20:37:21.138543+00:00"
     },
     {
       "s": "NIBE-B",
@@ -1129,7 +1129,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:37.571420+00:00"
+      "fetched_at": "2026-12-10T20:37:23.280308+00:00"
     },
     {
       "s": "BURE",
@@ -1153,7 +1153,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:39.709217+00:00"
+      "fetched_at": "2026-12-10T20:37:25.410282+00:00"
     },
     {
       "s": "EKOBOT",
@@ -1177,7 +1177,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:41.848889+00:00"
+      "fetched_at": "2026-12-10T20:37:27.554776+00:00"
     },
     {
       "s": "CELLINK",
@@ -1201,7 +1201,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:43.995049+00:00"
+      "fetched_at": "2026-12-10T20:37:29.697430+00:00"
     },
     {
       "s": "IMINT",
@@ -1225,7 +1225,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:46.140838+00:00"
+      "fetched_at": "2026-12-10T20:37:31.836934+00:00"
     },
     {
       "s": "NEONODE",
@@ -1249,7 +1249,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:48.279157+00:00"
+      "fetched_at": "2026-12-10T20:37:33.980896+00:00"
     },
     {
       "s": "CLAVISTER",
@@ -1273,7 +1273,7 @@
       "is_watch": false,
       "good_news": false,
       "mention_spike": 0,
-      "fetched_at": "2026-12-09T18:43:50.421074+00:00"
+      "fetched_at": "2026-12-10T20:37:36.126007+00:00"
     }
   ]
 }
